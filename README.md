@@ -28,9 +28,9 @@ shows you what changed.
 
 ## 🎬 Demo video
 
-[![Watch the demo: one question, two dates, two right answers](docs/media/video.webp)](docs/media/demo_compressed.mp4)
+https://github.com/user-attachments/assets/4f44a109-6012-4bba-b1c8-e2e9e09e1509
 
-*2:01 with voiceover and captions · [script](docs/voiceover-script.md)*
+*2:01 with voiceover and captions · [video file](docs/media/demo_compressed.mp4) · [script](docs/voiceover-script.md)*
 
 ## 📊 Results
 
