@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use Stichtag, its models or its results, please cite it."
+title: "Stichtag: search EU law as it stood on any day"
+type: software
+authors:
+  - family-names: Midha
+    given-names: Utkarsh
+repository-code: "https://github.com/UtkarshMidha/stichtag"
+url: "https://huggingface.co/UtkarshMidha/stichtag-app"
+license: Apache-2.0
+version: 0.1.0
+date-released: "2026-12-23"

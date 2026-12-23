@@ -181,3 +181,17 @@ Law texts: EUR-Lex, © European Union, CC BY 4.0, split into paragraphs and with
 Base models: [multilingual-e5-large](https://huggingface.co/intfloat/multilingual-e5-large) (MIT) and
 [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) (Apache-2.0).
 Bundled with the page: [Motion](https://motion.dev) and [three.js](https://threejs.org) (MIT), Archivo and Source Serif 4 (OFL).
+
+## 📄 License and citation
+
+[Apache 2.0](LICENSE). You may use, change and share the code, also commercially. If you share it or something
+built on it, you must keep the [NOTICE](NOTICE) with my name. If you use Stichtag, its models or its results, please cite:
+
+```bibtex
+@software{midha2026stichtag,
+  author = {Midha, Utkarsh},
+  title  = {Stichtag: search EU law as it stood on any day},
+  year   = {2026},
+  url    = {https://github.com/UtkarshMidha/stichtag}
+}
+```
