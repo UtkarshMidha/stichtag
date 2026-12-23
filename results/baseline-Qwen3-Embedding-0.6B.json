@@ -1,0 +1,54 @@
+{
+ "name": "baseline-Qwen3-Embedding-0.6B",
+ "base": "Qwen/Qwen3-Embedding-0.6B",
+ "path": null,
+ "dev": 0.7003,
+ "minutes": 0.4,
+ "train_questions": 18133,
+ "dev/change": {
+  "n": 46,
+  "recall@1": 0.6522,
+  "recall@5": 0.8478,
+  "recall@10": 0.8696,
+  "mrr@10": 0.7422
+ },
+ "dev/plain": {
+  "n": 369,
+  "recall@1": 0.5854,
+  "recall@5": 0.8537,
+  "recall@10": 0.897,
+  "mrr@10": 0.7003
+ },
+ "test_new_article/change": {
+  "n": 104,
+  "recall@1": 0.5577,
+  "recall@5": 0.7788,
+  "recall@10": 0.8462,
+  "mrr@10": 0.6558
+ },
+ "test_new_article/plain": {
+  "n": 702,
+  "recall@1": 0.6211,
+  "recall@5": 0.8533,
+  "recall@10": 0.9003,
+  "mrr@10": 0.7189
+ },
+ "test_new_law/change": {
+  "n": 64,
+  "recall@1": 0.5625,
+  "recall@5": 0.875,
+  "recall@10": 0.9062,
+  "mrr@10": 0.6875
+ },
+ "test_new_law/plain": {
+  "n": 1413,
+  "recall@1": 0.6129,
+  "recall@5": 0.8507,
+  "recall@10": 0.9052,
+  "mrr@10": 0.7128
+ },
+ "no_date_filter": {
+  "n": 214,
+  "wrong_version": 0.5794
+ }
+}

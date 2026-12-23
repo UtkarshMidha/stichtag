@@ -1,0 +1,25 @@
+{
+ "gpu": "NVIDIA H200 NVL",
+ "embed-multilingual-e5-large-5e-5-0": {
+  "passages_per_s": 1468,
+  "peak_gb": 3.3,
+  "parameters_m": 560,
+  "question": {
+   "p50_ms": 5.8,
+   "p95_ms": 29.4
+  },
+  "full_search_10": {
+   "p50_ms": 38.6,
+   "p95_ms": 43.9
+  }
+ },
+ "Qwen3-Embedding-8B": {
+  "passages_per_s": 89,
+  "peak_gb": 28.0,
+  "parameters_m": 7567,
+  "question": {
+   "p50_ms": 13.8,
+   "p95_ms": 38.9
+  }
+ }
+}

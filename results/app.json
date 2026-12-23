@@ -1,0 +1,44 @@
+{
+ "dev/change": {
+  "n": 46,
+  "recall@1": 0.8478,
+  "recall@5": 0.9348,
+  "recall@10": 0.9783,
+  "mrr@10": 0.898
+ },
+ "dev/plain": {
+  "n": 369,
+  "recall@1": 0.878,
+  "recall@5": 0.9892,
+  "recall@10": 0.9973,
+  "mrr@10": 0.9275
+ },
+ "test_new_article/change": {
+  "n": 104,
+  "recall@1": 0.8365,
+  "recall@5": 0.9327,
+  "recall@10": 0.9423,
+  "mrr@10": 0.8774
+ },
+ "test_new_article/plain": {
+  "n": 702,
+  "recall@1": 0.916,
+  "recall@5": 0.9858,
+  "recall@10": 0.99,
+  "mrr@10": 0.9472
+ },
+ "test_new_law/change": {
+  "n": 64,
+  "recall@1": 0.9062,
+  "recall@5": 0.9219,
+  "recall@10": 0.9219,
+  "mrr@10": 0.9141
+ },
+ "test_new_law/plain": {
+  "n": 1413,
+  "recall@1": 0.8924,
+  "recall@5": 0.9745,
+  "recall@10": 0.9766,
+  "mrr@10": 0.9286
+ }
+}

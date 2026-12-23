@@ -1,0 +1,54 @@
+{
+ "name": "baseline-multilingual-e5-large",
+ "base": "intfloat/multilingual-e5-large",
+ "path": null,
+ "dev": 0.7508,
+ "minutes": 0.2,
+ "train_questions": 18133,
+ "dev/change": {
+  "n": 46,
+  "recall@1": 0.7174,
+  "recall@5": 0.913,
+  "recall@10": 0.9348,
+  "mrr@10": 0.8089
+ },
+ "dev/plain": {
+  "n": 369,
+  "recall@1": 0.6477,
+  "recall@5": 0.8862,
+  "recall@10": 0.935,
+  "mrr@10": 0.7508
+ },
+ "test_new_article/change": {
+  "n": 104,
+  "recall@1": 0.6635,
+  "recall@5": 0.8462,
+  "recall@10": 0.9135,
+  "mrr@10": 0.7469
+ },
+ "test_new_article/plain": {
+  "n": 702,
+  "recall@1": 0.7066,
+  "recall@5": 0.9103,
+  "recall@10": 0.9487,
+  "mrr@10": 0.7943
+ },
+ "test_new_law/change": {
+  "n": 64,
+  "recall@1": 0.7031,
+  "recall@5": 0.9219,
+  "recall@10": 0.9844,
+  "mrr@10": 0.7968
+ },
+ "test_new_law/plain": {
+  "n": 1413,
+  "recall@1": 0.7417,
+  "recall@5": 0.92,
+  "recall@10": 0.9582,
+  "mrr@10": 0.8217
+ },
+ "no_date_filter": {
+  "n": 214,
+  "wrong_version": 0.5561
+ }
+}

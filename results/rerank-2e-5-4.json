@@ -1,0 +1,54 @@
+{
+ "name": "rerank-2e-5-4",
+ "base": "intfloat/multilingual-e5-large",
+ "path": "out/models/rerank-2e-5-4",
+ "dev": 0.918,
+ "minutes": 21.7,
+ "train_questions": 18133,
+ "dev/change": {
+  "n": 46,
+  "recall@1": 0.8696,
+  "recall@5": 0.9348,
+  "recall@10": 0.9565,
+  "mrr@10": 0.9058
+ },
+ "dev/plain": {
+  "n": 369,
+  "recall@1": 0.8672,
+  "recall@5": 0.981,
+  "recall@10": 0.9892,
+  "mrr@10": 0.918
+ },
+ "test_new_article/change": {
+  "n": 104,
+  "recall@1": 0.8942,
+  "recall@5": 0.9808,
+  "recall@10": 0.9904,
+  "mrr@10": 0.9323
+ },
+ "test_new_article/plain": {
+  "n": 702,
+  "recall@1": 0.9145,
+  "recall@5": 0.9929,
+  "recall@10": 0.9972,
+  "mrr@10": 0.9498
+ },
+ "test_new_law/change": {
+  "n": 64,
+  "recall@1": 0.875,
+  "recall@5": 0.9688,
+  "recall@10": 0.9688,
+  "mrr@10": 0.9141
+ },
+ "test_new_law/plain": {
+  "n": 1413,
+  "recall@1": 0.9023,
+  "recall@5": 0.9887,
+  "recall@10": 0.9958,
+  "mrr@10": 0.9398
+ },
+ "no_date_filter": {
+  "n": 212,
+  "wrong_version": 0.5472
+ }
+}

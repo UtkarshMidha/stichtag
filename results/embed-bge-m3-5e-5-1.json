@@ -1,0 +1,54 @@
+{
+ "name": "embed-bge-m3-5e-5-1",
+ "base": "BAAI/bge-m3",
+ "path": "out/models/embed-bge-m3-5e-5-1",
+ "dev": 0.9018,
+ "minutes": 10.7,
+ "train_questions": 18133,
+ "dev/change": {
+  "n": 46,
+  "recall@1": 0.6522,
+  "recall@5": 0.913,
+  "recall@10": 0.9348,
+  "mrr@10": 0.7442
+ },
+ "dev/plain": {
+  "n": 369,
+  "recall@1": 0.8401,
+  "recall@5": 0.981,
+  "recall@10": 0.9973,
+  "mrr@10": 0.9018
+ },
+ "test_new_article/change": {
+  "n": 104,
+  "recall@1": 0.75,
+  "recall@5": 0.9231,
+  "recall@10": 0.9615,
+  "mrr@10": 0.8148
+ },
+ "test_new_article/plain": {
+  "n": 702,
+  "recall@1": 0.8162,
+  "recall@5": 0.9815,
+  "recall@10": 0.9915,
+  "mrr@10": 0.891
+ },
+ "test_new_law/change": {
+  "n": 64,
+  "recall@1": 0.7812,
+  "recall@5": 0.9219,
+  "recall@10": 0.9375,
+  "mrr@10": 0.8367
+ },
+ "test_new_law/plain": {
+  "n": 1413,
+  "recall@1": 0.8202,
+  "recall@5": 0.9611,
+  "recall@10": 0.9816,
+  "mrr@10": 0.8816
+ },
+ "no_date_filter": {
+  "n": 214,
+  "wrong_version": 0.5607
+ }
+}

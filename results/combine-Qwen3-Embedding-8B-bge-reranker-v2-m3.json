@@ -1,0 +1,54 @@
+{
+ "name": "combine-Qwen3-Embedding-8B-bge-reranker-v2-m3",
+ "base": "Qwen/Qwen3-Embedding-8B",
+ "path": null,
+ "dev": 0.8601,
+ "minutes": 9.5,
+ "train_questions": 18133,
+ "dev/change": {
+  "n": 46,
+  "recall@1": 0.8478,
+  "recall@5": 0.9565,
+  "recall@10": 0.9783,
+  "mrr@10": 0.901
+ },
+ "dev/plain": {
+  "n": 369,
+  "recall@1": 0.7886,
+  "recall@5": 0.9458,
+  "recall@10": 0.9702,
+  "mrr@10": 0.8601
+ },
+ "test_new_article/change": {
+  "n": 104,
+  "recall@1": 0.8173,
+  "recall@5": 0.9615,
+  "recall@10": 0.9808,
+  "mrr@10": 0.8786
+ },
+ "test_new_article/plain": {
+  "n": 702,
+  "recall@1": 0.812,
+  "recall@5": 0.9644,
+  "recall@10": 0.9815,
+  "mrr@10": 0.8822
+ },
+ "test_new_law/change": {
+  "n": 64,
+  "recall@1": 0.8594,
+  "recall@5": 0.9688,
+  "recall@10": 1.0,
+  "mrr@10": 0.9111
+ },
+ "test_new_law/plain": {
+  "n": 1413,
+  "recall@1": 0.8266,
+  "recall@5": 0.9582,
+  "recall@10": 0.9774,
+  "mrr@10": 0.8843
+ },
+ "no_date_filter": {
+  "n": 214,
+  "wrong_version": 0.5607
+ }
+}

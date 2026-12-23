@@ -1,0 +1,40 @@
+---
+language: de
+license: apache-2.0
+base_model: BAAI/bge-reranker-v2-m3
+library_name: sentence-transformers
+pipeline_tag: text-ranking
+tags: [legal, german, eu-law]
+---
+
+# Stichtag reranker
+
+**[Code and app on GitHub](https://github.com/UtkarshMidha/stichtag)** · [Demo video](https://huggingface.co/UtkarshMidha/stichtag-app)
+
+Puts paragraphs of EU law in German in order of how well they answer a question. Trained on 18,133 synthetic questions about
+CRR, REACH and DSGVO with 4 similar wrong paragraphs each, 3 epochs, learning rate 1e-5.
+
+```python
+from sentence_transformers import CrossEncoder
+model = CrossEncoder("UtkarshMidha/stichtag-reranker", max_length=768)
+model.predict([("Wie schnell muss ich eine Datenpanne melden?", "DSGVO Art. 33 Abs. 1 ...")])
+```
+
+## Results
+
+Right paragraph first, on 1,413 questions about two laws (MDR, LMIV) that were not in the training data:
+
+| Search | Recall@1 |
+|---|---|
+| BM25 | 49% |
+| multilingual-e5-large, untrained | 74% |
+| Qwen3-Embedding-8B, untrained | 79% |
+| Stichtag e5-large | 81% |
+| Stichtag e5-large + Stichtag reranker | 90% |
+
+## Limits
+
+Training and test questions were written by the same AI model (Qwen3.8-27B, checked by Gemma 4 31B), so results with real
+questions may be lower. Only tested on five EU laws in German. Not legal advice.
+
+Training text: EUR-Lex, © European Union, CC BY 4.0, split into paragraphs.

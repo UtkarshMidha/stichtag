@@ -1,0 +1,54 @@
+{
+ "name": "embed-Qwen3-Embedding-0.6B-2e-5-0",
+ "base": "Qwen/Qwen3-Embedding-0.6B",
+ "path": "out/models/embed-Qwen3-Embedding-0.6B-2e-5-0",
+ "dev": 0.9141,
+ "minutes": 10.6,
+ "train_questions": 18133,
+ "dev/change": {
+  "n": 46,
+  "recall@1": 0.7609,
+  "recall@5": 0.913,
+  "recall@10": 0.9565,
+  "mrr@10": 0.8274
+ },
+ "dev/plain": {
+  "n": 369,
+  "recall@1": 0.8564,
+  "recall@5": 0.9783,
+  "recall@10": 0.9892,
+  "mrr@10": 0.9141
+ },
+ "test_new_article/change": {
+  "n": 104,
+  "recall@1": 0.7692,
+  "recall@5": 0.9712,
+  "recall@10": 0.9808,
+  "mrr@10": 0.8423
+ },
+ "test_new_article/plain": {
+  "n": 702,
+  "recall@1": 0.849,
+  "recall@5": 0.9858,
+  "recall@10": 0.9957,
+  "mrr@10": 0.9085
+ },
+ "test_new_law/change": {
+  "n": 64,
+  "recall@1": 0.7188,
+  "recall@5": 0.9219,
+  "recall@10": 0.9375,
+  "mrr@10": 0.795
+ },
+ "test_new_law/plain": {
+  "n": 1413,
+  "recall@1": 0.8153,
+  "recall@5": 0.9533,
+  "recall@10": 0.9788,
+  "mrr@10": 0.8749
+ },
+ "no_date_filter": {
+  "n": 214,
+  "wrong_version": 0.5607
+ }
+}
